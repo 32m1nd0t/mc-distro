@@ -1,5 +1,5 @@
 {
-  "version": "1.0.93",
+  "version": "1.0.94",
   "rss": "<LINK TO RSS FEED>",
   "discord": {
     "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
@@ -12,7 +12,7 @@
       "name": "꿀통서버",
       "description": "꿀통서버 Minecraft 26.4 (Fabric v0.20.1)",
       "icon": null,
-      "version": "1.0.90",
+      "version": "1.0.91",
       "address": "wlsserver.duckdns.org:25565",
       "minecraftVersion": "26.4",
       "javaOptions": {
@@ -186,13 +186,13 @@
           }
         },
         {
-          "id": "generated.fabricmod:honey_custom_menus:1.0.3+mc26.4@jar",
+          "id": "generated.fabricmod:honey_custom_menus:1.0.4+mc26.4@jar",
           "name": "Honey Custom Menus",
           "type": "FabricMod",
           "artifact": {
-            "size": 21425354,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/honey-custom-menus-client-1.0.3.jar",
-            "MD5": "e5cdb9cf57937aa3796f245c9119ca1e"
+            "size": 21425430,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/honey-custom-menus-client-1.0.4.jar",
+            "MD5": "8b915333d6615878521b6ed2076961a8"
           }
         },
         {

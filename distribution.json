@@ -1,5 +1,5 @@
 {
-  "version": "1.0.90",
+  "version": "1.0.91",
   "rss": "<LINK TO RSS FEED>",
   "discord": {
     "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
@@ -8,13 +8,13 @@
   },
   "servers": [
     {
-      "id": "wlsserver-26.2",
+      "id": "wlsserver-26.4",
       "name": "꿀통서버",
-      "description": "꿀통서버 Minecraft 26.2 (Fabric v0.19.3)",
+      "description": "꿀통서버 Minecraft 26.4 (Fabric v0.20.1)",
       "icon": null,
-      "version": "1.0.87",
+      "version": "1.0.88",
       "address": "wlsserver.duckdns.org:25565",
-      "minecraftVersion": "26.2",
+      "minecraftVersion": "26.4",
       "javaOptions": {
         "distribution": "TEMURIN",
         "supported": ">=25.x <26",
@@ -24,23 +24,23 @@
       "autoconnect": true,
       "modules": [
         {
-          "id": "net.fabricmc:fabric-loader:0.19.3",
+          "id": "net.fabricmc:fabric-loader:0.20.1",
           "name": "Fabric (fabric-loader)",
           "type": "Fabric",
           "artifact": {
-            "size": 1976502,
-            "MD5": "881e0e9f53a11b9ad468b47afd678bfd",
-            "url": "https://32m1nd0t.github.io/mc-distro/repo/lib/net/fabricmc/fabric-loader/0.19.3/fabric-loader-0.19.3.jar"
+            "size": 1988880,
+            "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
+            "url": "https://32m1nd0t.github.io/mc-distro/repo/lib/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
           },
           "subModules": [
             {
-              "id": "26.2-fabric-0.19.3",
+              "id": "26.4-fabric-0.20.1",
               "name": "Fabric (version.json)",
               "type": "VersionManifest",
               "artifact": {
-                "size": 2778,
-                "url": "https://32m1nd0t.github.io/mc-distro/repo/versions/26.2-fabric-0.19.3/26.2-fabric-0.19.3.json",
-                "MD5": "bebc86cd7b22ad8d5ae3d536bb280a34"
+                "size": 2838,
+                "url": "https://32m1nd0t.github.io/mc-distro/repo/versions/26.4-fabric-0.20.1/26.4-fabric-0.20.1.json",
+                "MD5": "9e747466e03ae04aa1e1d8ec62eddcd3"
               }
             },
             {
@@ -94,205 +94,195 @@
               }
             },
             {
-              "id": "net.fabricmc:sponge-mixin:0.17.3+mixin.0.8.7",
+              "id": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
               "name": "Fabric (sponge-mixin)",
               "type": "Library",
               "artifact": {
-                "size": 1540060,
-                "MD5": "87002a5fc9faa1543bf4204f8d5876fb",
-                "url": "https://32m1nd0t.github.io/mc-distro/repo/lib/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar"
+                "size": 1551593,
+                "MD5": "5fd69fb11801c52d88a854ffe05eb839",
+                "url": "https://32m1nd0t.github.io/mc-distro/repo/lib/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
               }
             }
           ]
         },
         {
-          "id": "generated.fabricmod:fabric-api:0.158.0+26.2@jar",
+          "id": "generated.fabricmod:fabric-api-0.169.4+26.4@jar",
           "name": "Fabric API",
           "type": "FabricMod",
           "artifact": {
-            "size": 2535765,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/fabric-api-0.158.0+26.2.jar",
-            "MD5": "238103e925b6d9980a58fb283f02f597"
+            "size": 1839181,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/fabric-api-0.169.4+26.4.jar",
+            "MD5": "ee5ace8f2d2b41eb18924437bdcd7689"
           }
         },
         {
-          "id": "generated.fabricmod:cloth-config:26.2.155@jar",
+          "id": "generated.fabricmod:cloth-config-fabric-26.4.173@jar",
           "name": "Cloth Config API",
           "type": "FabricMod",
           "artifact": {
-            "size": 1135186,
-            "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/Nv3xnWXd/cloth-config-26.2.155.jar",
-            "MD5": "776ec6f7bea662823c7acc7aa8b66c68"
+            "size": 1134145,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/cloth-config-fabric-26.4.173.jar",
+            "MD5": "ab35484d74ac5e7498561b475719937d"
           }
         },
         {
-          "id": "generated.fabricmod:player-animation-library:1.2.6+mc.26.2@jar",
+          "id": "generated.fabricmod:PlayerAnimationLibMerged-1.3.1+mc.26.x@jar",
           "name": "Player Animation Library",
           "type": "FabricMod",
           "artifact": {
-            "size": 419757,
-            "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/Hq1CwB9w/PlayerAnimationLibMerged-1.2.6%2Bmc.26.2.jar",
-            "MD5": "a993c98b0c19c7278fde4020210ec424"
+            "size": 1496932,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/PlayerAnimationLibMerged-1.3.1+mc.26.x.jar",
+            "MD5": "8193e7c1839b36580b957e1e927f4902"
           }
         },
         {
-          "id": "generated.fabricmod:smoothplayeranimations:1.0.4+26.2@jar",
-          "name": "Smooth Player Animations",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 381617,
-            "url": "https://cdn.modrinth.com/data/ZdlGpqTS/versions/mmGc0C8V/SmoothPlayerAnimations_Fabric_26.2_1.0.4.jar",
-            "MD5": "137ec957fd6729f9c4786ccea7c1a0c3"
-          }
-        },
-        {
-          "id": "fuzs.forgeconfigapiport.fabric.impl:forgeconfigapiport:26.2.1@jar",
+          "id": "generated.fabricmod:ForgeConfigAPIPort-v26.4.2-mc26.4.x-Fabric@jar",
           "name": "Forge Config API Port",
           "type": "FabricMod",
           "artifact": {
-            "size": 609550,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/ForgeConfigAPIPort-v26.2.1-mc26.2.x-Fabric.jar",
-            "MD5": "bb4e3132796ab0e4bee044e8f11f6941"
+            "size": 608141,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/ForgeConfigAPIPort-v26.4.2-mc26.4.x-Fabric.jar",
+            "MD5": "f168bb9a474da0b59ff02667a3ab6acc"
           }
         },
         {
-          "id": "generated.fabricmod:iris:1.11.2+mc26.2@jar",
+          "id": "generated.fabricmod:iris-fabric-1.12.4+mc26.4@jar",
           "name": "Iris",
           "type": "FabricMod",
           "artifact": {
-            "size": 2820763,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/iris-fabric-1.11.2+mc26.2.jar",
-            "MD5": "11c0b0d99bf9d9cb55f9e35a2d6bb85f"
+            "size": 3346045,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/iris-fabric-1.12.4+mc26.4.jar",
+            "MD5": "958136eec337fe956e80032c3eb0ef5a"
           }
         },
         {
-          "id": "journeymap:journeymap:26.2-6.0.7@jar",
+          "id": "generated.fabricmod:journeymap-fabric-26.4-6.0.12@jar",
           "name": "Journeymap",
           "type": "FabricMod",
           "artifact": {
-            "size": 4342831,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/journeymap-fabric-26.2-6.0.7.jar",
-            "MD5": "0fdb40335b421c7b4f0023074136c996"
+            "size": 4423498,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/journeymap-fabric-26.4-6.0.12.jar",
+            "MD5": "ba19b277f12cba748c8268e5073cdcca"
           }
         },
         {
-          "id": "dev.erudites.mods:koreanify:0.1.11+mc26.1.2@jar",
+          "id": "generated.fabricmod:koreanify-fabric-0.3.0+mc26.4@jar",
           "name": "Koreanify",
           "type": "FabricMod",
           "artifact": {
-            "size": 87251,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/koreanify-fabric-0.1.11+mc26.1.2.jar",
-            "MD5": "6d11df1369eb7a86359c6d79c98c6e1c"
+            "size": 91380,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/koreanify-fabric-0.3.0+mc26.4.jar",
+            "MD5": "d549dfaa9bd7bc372da61603ac48db0b"
           }
         },
         {
-          "id": "kr.honey.imefix:honey_ime_fix:1.0.1@jar",
+          "id": "generated.fabricmod:honey-ime-fix-1.0.1@jar",
           "name": "HoneyIMEFix",
           "type": "FabricMod",
           "artifact": {
-            "size": 11278,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/honey-ime-fix-1.0.1.jar",
-            "MD5": "ede699c1d136cc7c1de1ce6c23ac1171"
+            "size": 11270,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/honey-ime-fix-1.0.1.jar",
+            "MD5": "bcc26601274cede0fdf504eb06f8b544"
           }
         },
         {
-          "id": "kr.honey.custommenus:honey_custom_menus:1.0.2@jar",
+          "id": "generated.fabricmod:honey-custom-menus-client-1.0.2@jar",
           "name": "Honey Custom Menus",
           "type": "FabricMod",
           "artifact": {
-            "size": 21426394,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/honey-custom-menus-client-1.0.2.jar",
-            "MD5": "2ded74cc315558788a53ca1bc96ba3cb"
+            "size": 21425290,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/honey-custom-menus-client-1.0.2.jar",
+            "MD5": "896f714926b0207df34084400b2458da"
           }
         },
         {
-          "id": "kr.honey.typing:honey_typing_client:1.0.0@jar",
+          "id": "generated.fabricmod:honey-typing-client-1.0.0@jar",
           "name": "Honey Typing Indicator",
           "type": "FabricMod",
           "artifact": {
-            "size": 5836,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/honey-typing-client-1.0.0.jar",
-            "MD5": "874a11adcdbf25e13588820fb3cc74ab"
+            "size": 5775,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/honey-typing-client-1.0.0.jar",
+            "MD5": "357939d81e57882ebc71d60a44c4c211"
           }
         },
         {
-          "id": "icyllis.modernui.mc:modernui:3.13.0.7-SNAPSHOT@jar",
+          "id": "generated.fabricmod:ModernUI-Fabric-26.4-3.14.9.4.264-universal@jar",
           "name": "Modern UI",
           "type": "FabricMod",
           "artifact": {
-            "size": 24460489,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/ModernUI-Fabric-26.2-3.13.0.7-SNAPSHOT-universal.jar",
-            "MD5": "0071645ab2f5afbcf7486efc4da0df40"
+            "size": 24626558,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/ModernUI-Fabric-26.4-3.14.9.4.264-universal.jar",
+            "MD5": "bbb9a55b30f219d339136c6b4f3b553d"
           }
         },
         {
-          "id": "net.caffeinemc.mods:sodium:0.9.1+mc26.2@jar",
+          "id": "generated.fabricmod:sodium-fabric-0.9.4+mc26.4@jar",
           "name": "Sodium",
           "type": "FabricMod",
           "artifact": {
-            "size": 1834384,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/sodium-fabric-0.9.1+mc26.2.jar",
-            "MD5": "12238397e6e067c00369e72999e8d163"
+            "size": 2228088,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/sodium-fabric-0.9.4+mc26.4.jar",
+            "MD5": "2d5687f3ebe0bf9f4914a994b7ad6d51"
           }
         },
         {
-          "id": "generated.fabricmod:fancymenu:3.9.12@jar",
+          "id": "generated.fabricmod:fancymenu_fabric_3.11.3_MC_26.4@jar",
           "name": "FancyMenu",
           "type": "FabricMod",
           "artifact": {
-            "size": 26292318,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/fancymenu_fabric_3.9.12_MC_26.2.jar",
-            "MD5": "129db86eb8c38da95a2d68df86b565b6"
+            "size": 38786776,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/fancymenu_fabric_3.11.3_MC_26.4.jar",
+            "MD5": "cd986cb24172b1115f57724f71bab67d"
           }
         },
         {
-          "id": "generated.fabricmod:konkrete:1.11.1@jar",
+          "id": "generated.fabricmod:konkrete_fabric_1.11.2_MC_26.4@jar",
           "name": "Konkrete",
           "type": "FabricMod",
           "artifact": {
-            "size": 764987,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/konkrete_fabric_1.11.1_MC_26.2.jar",
-            "MD5": "554b9dcace4914a50d75f30476b94b9d"
+            "size": 1218890,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/konkrete_fabric_1.11.2_MC_26.4.jar",
+            "MD5": "61ff12a90ccae7d8ddea44bb5b267046"
           }
         },
         {
-          "id": "generated.fabricmod:melody:1.0.17@jar",
+          "id": "generated.fabricmod:melody_fabric_1.0.18_MC_26.4@jar",
           "name": "Melody",
           "type": "FabricMod",
           "artifact": {
-            "size": 227497,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/melody_fabric_1.0.17_MC_26.2.jar",
-            "MD5": "21c701fff3660dd40c086fc3f47f526d"
+            "size": 685789,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/melody_fabric_1.0.18_MC_26.4.jar",
+            "MD5": "42146498bdf005e711c7dd4024a4617b"
           }
         },
         {
-          "id": "generated.fabricmod:commandkeys:3.103.1+26.2@jar",
+          "id": "generated.fabricmod:commandkeys-fabric-3.105.0-beta.3+26.4@jar",
           "name": "Command Keys",
           "type": "FabricMod",
           "artifact": {
-            "size": 269777,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/commandkeys-fabric-3.103.1+26.2.jar",
-            "MD5": "b57a78358d94092daa858eba18416430"
+            "size": 269159,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/commandkeys-fabric-3.105.0-beta.3+26.4.jar",
+            "MD5": "96d3d65e35f5eb5ab7031ebcfb554a5d"
           }
         },
         {
-          "id": "generated.fabricmod:modmenu:20.0.1@jar",
+          "id": "generated.fabricmod:modmenu-22.0.0-rc.1@jar",
           "name": "Mod Menu",
           "type": "FabricMod",
           "artifact": {
-            "size": 614002,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/modmenu-20.0.1.jar",
-            "MD5": "87749d37d34f7e3b9d41f93135474346"
+            "size": 897364,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/modmenu-22.0.0-rc.1.jar",
+            "MD5": "89ae1d4640d47b3210d4936c91b1d794"
           }
         },
         {
-          "id": "generated.fabricmod:placeholder-api:3.1.0-beta.1+26.2@jar",
+          "id": "generated.fabricmod:placeholder-api-3.3.0+26.4@jar",
           "name": "Text Placeholder API",
           "type": "FabricMod",
           "artifact": {
-            "size": 254973,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/fabricmods/required/placeholder-api-3.1.0-beta.1+26.2.jar",
-            "MD5": "2acee95d87c4e626781880017e3ee03d"
+            "size": 256414,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/placeholder-api-3.3.0+26.4.jar",
+            "MD5": "b95a8ef9c4079126508b31634a90c4c8"
           }
         },
         {
@@ -301,7 +291,7 @@
           "type": "File",
           "artifact": {
             "size": 0,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/config/ModernUI/bootstrap.properties",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/config/ModernUI/bootstrap.properties",
             "MD5": "d41d8cd98f00b204e9800998ecf8427e",
             "path": "config/ModernUI/bootstrap.properties"
           }
@@ -312,7 +302,7 @@
           "type": "File",
           "artifact": {
             "size": 9310,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/config/ModernUI/client.toml",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/config/ModernUI/client.toml",
             "MD5": "b09d9f7c64a45f964af649da8e564b0c",
             "path": "config/ModernUI/client.toml"
           }
@@ -323,7 +313,7 @@
           "type": "File",
           "artifact": {
             "size": 152,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/config/ModernUI/common.toml",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/config/ModernUI/common.toml",
             "MD5": "2cec26207ef90ac0749caef7d2e7eb39",
             "path": "config/ModernUI/common.toml"
           }
@@ -334,7 +324,7 @@
           "type": "File",
           "artifact": {
             "size": 5701,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/config/ModernUI/text.toml",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/config/ModernUI/text.toml",
             "MD5": "ee641a3f8cb82e9b19a549c2ed5eda3d",
             "path": "config/ModernUI/text.toml"
           }
@@ -345,7 +335,7 @@
           "type": "File",
           "artifact": {
             "size": 1472,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/config/commandkeys.json",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/config/commandkeys.json",
             "MD5": "3bffaa0ba108ddf0fbb91dc3b45fff6e",
             "path": "config/commandkeys.json"
           }
@@ -356,7 +346,7 @@
           "type": "File",
           "artifact": {
             "size": 278,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/config/fancymenu/options.txt",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/config/fancymenu/options.txt",
             "MD5": "341cb5b305fd1d05485de63d6c765d5f",
             "path": "config/fancymenu/options.txt"
           }
@@ -367,7 +357,7 @@
           "type": "File",
           "artifact": {
             "size": 311,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/config/fancymenu/custom_gui_screens.txt",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/config/fancymenu/custom_gui_screens.txt",
             "MD5": "e77e28c2fc528bcf3d33f57cab7c7196",
             "path": "config/fancymenu/custom_gui_screens.txt"
           }
@@ -378,7 +368,7 @@
           "type": "File",
           "artifact": {
             "size": 27718,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/config/fancymenu/customization/wls_quick_menu.txt",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/config/fancymenu/customization/wls_quick_menu.txt",
             "MD5": "351eded803d282b6b9d533be8206327a",
             "path": "config/fancymenu/customization/wls_quick_menu.txt"
           }
@@ -389,7 +379,7 @@
           "type": "File",
           "artifact": {
             "size": 1760880,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/config/fancymenu/assets/wls_quick_menu_6.png",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/config/fancymenu/assets/wls_quick_menu_6.png",
             "MD5": "186120e75cb1632992262d40fcfb2398",
             "path": "config/fancymenu/assets/wls_quick_menu_6.png"
           }
@@ -400,7 +390,7 @@
           "type": "File",
           "artifact": {
             "size": 2802,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/journeymap/config/6.0/journeymap.core.config",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/journeymap/config/6.0/journeymap.core.config",
             "MD5": "abfa010331073d509c7e53b46271a160",
             "path": "journeymap/config/6.0/journeymap.core.config"
           }
@@ -411,7 +401,7 @@
           "type": "File",
           "artifact": {
             "size": 1324,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/journeymap/config/6.0/journeymap.fullmap.config",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/journeymap/config/6.0/journeymap.fullmap.config",
             "MD5": "264f285e261f79d36174e41b6ae93862",
             "path": "journeymap/config/6.0/journeymap.fullmap.config"
           }
@@ -422,7 +412,7 @@
           "type": "File",
           "artifact": {
             "size": 2335,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/journeymap/config/6.0/journeymap.minimap.config",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/journeymap/config/6.0/journeymap.minimap.config",
             "MD5": "8db5fe0387d6519925a82e661fda44d7",
             "path": "journeymap/config/6.0/journeymap.minimap.config"
           }
@@ -433,7 +423,7 @@
           "type": "File",
           "artifact": {
             "size": 2341,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/journeymap/config/6.0/journeymap.minimap2.config",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/journeymap/config/6.0/journeymap.minimap2.config",
             "MD5": "1fb4e9f7277decb83b10d79177623461",
             "path": "journeymap/config/6.0/journeymap.minimap2.config"
           }
@@ -444,7 +434,7 @@
           "type": "File",
           "artifact": {
             "size": 668,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/journeymap/config/6.0/journeymap.rendering.config",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/journeymap/config/6.0/journeymap.rendering.config",
             "MD5": "bdead7b97d4b83acac9313e95b92713d",
             "path": "journeymap/config/6.0/journeymap.rendering.config"
           }
@@ -455,7 +445,7 @@
           "type": "File",
           "artifact": {
             "size": 969,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/journeymap/config/6.0/journeymap.topo.config",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/journeymap/config/6.0/journeymap.topo.config",
             "MD5": "81c2fbc39d9191bb0d83304777f0d3b8",
             "path": "journeymap/config/6.0/journeymap.topo.config"
           }
@@ -466,7 +456,7 @@
           "type": "File",
           "artifact": {
             "size": 1407,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/journeymap/config/6.0/journeymap.waypoint.config",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/journeymap/config/6.0/journeymap.waypoint.config",
             "MD5": "c06d1c818ab58f1338aa050d876ebef9",
             "path": "journeymap/config/6.0/journeymap.waypoint.config"
           }
@@ -477,7 +467,7 @@
           "type": "File",
           "artifact": {
             "size": 159,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/journeymap/config/6.0/journeymap.webmap.config",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/journeymap/config/6.0/journeymap.webmap.config",
             "MD5": "7922426e43c1e8a38ec0dd39c16c1d4c",
             "path": "journeymap/config/6.0/journeymap.webmap.config"
           }
@@ -488,7 +478,7 @@
           "type": "File",
           "artifact": {
             "size": 546925,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/shaderpacks/ComplementaryReimagined_r5.8.1.zip",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/shaderpacks/ComplementaryReimagined_r5.8.1.zip",
             "MD5": "8dbb914ed233d6e8183ce34eb26beaab",
             "path": "shaderpacks/ComplementaryReimagined_r5.8.1.zip"
           }
@@ -499,7 +489,7 @@
           "type": "File",
           "artifact": {
             "size": 93,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.2/files/servers.dat",
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/files/servers.dat",
             "MD5": "2419eed65f1274324ec8d025f58a9e8f",
             "path": "servers.dat"
           }

@@ -42,7 +42,7 @@
 	#But text rendering can be compatible with OptiFine Shaders and Iris Shaders.
 	#This does not affect text rendering in GUI.
 	#This option only applies to TrueType fonts.
-	useTextShadersInWorld = false
+	useTextShadersInWorld = true
 	#For "minecraft:default" font, should we keep some glyph providers of them?
 	#Ignore All: Only use Modern UI typeface list.
 	#Keep ASCII: Include minecraft:font/ascii.png, minecraft:font/accented.png, minecraft:font/nonlatin_european.png

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.96",
+  "version": "1.0.97",
   "rss": "<LINK TO RSS FEED>",
   "discord": {
     "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
@@ -10,11 +10,11 @@
     {
       "id": "wlsserver-26.4",
       "name": "꿀통서버",
-      "description": "꿀통서버 Minecraft 26.4 (Fabric v0.20.1)",
+      "description": "꿀통서버 Minecraft 26.4.1 (Fabric v0.20.1)",
       "icon": null,
-      "version": "1.0.93",
+      "version": "1.0.94",
       "address": "wlsserver.duckdns.org:25565",
-      "minecraftVersion": "26.4",
+      "minecraftVersion": "26.4.1",
       "javaOptions": {
         "distribution": "TEMURIN",
         "supported": ">=25.x <26",
@@ -34,13 +34,13 @@
           },
           "subModules": [
             {
-              "id": "26.4-fabric-0.20.1",
+              "id": "26.4.1-fabric-0.20.1",
               "name": "Fabric (version.json)",
               "type": "VersionManifest",
               "artifact": {
                 "size": 2838,
-                "url": "https://32m1nd0t.github.io/mc-distro/repo/versions/26.4-fabric-0.20.1/26.4-fabric-0.20.1.json",
-                "MD5": "9e747466e03ae04aa1e1d8ec62eddcd3"
+                "url": "https://32m1nd0t.github.io/mc-distro/repo/versions/26.4.1-fabric-0.20.1/26.4.1-fabric-0.20.1.json",
+                "MD5": "91cae9d67b68cd8d7cfbc01b3d31a7bb"
               }
             },
             {

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.98",
+  "version": "1.0.99",
   "rss": "<LINK TO RSS FEED>",
   "discord": {
     "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
@@ -12,7 +12,7 @@
       "name": "꿀통서버",
       "description": "꿀통서버 Minecraft 26.4.1 (Fabric v0.20.1)",
       "icon": null,
-      "version": "1.0.94",
+      "version": "1.0.95",
       "address": "wlsserver.duckdns.org:25565",
       "minecraftVersion": "26.4.1",
       "javaOptions": {
@@ -106,13 +106,13 @@
           ]
         },
         {
-          "id": "generated.fabricmod:fabric-api:0.169.4+26.4@jar",
+          "id": "generated.fabricmod:fabric-api:0.170.1+26.4.1@jar",
           "name": "Fabric API",
           "type": "FabricMod",
           "artifact": {
-            "size": 1839181,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/fabric-api-0.169.4+26.4.jar",
-            "MD5": "ee5ace8f2d2b41eb18924437bdcd7689"
+            "size": 1846734,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/fabric-api-0.170.1+26.4.1.jar",
+            "MD5": "723a9f032f46f7e9d1e059334633a9a7"
           }
         },
         {
@@ -136,33 +136,33 @@
           }
         },
         {
-          "id": "generated.fabricmod:forgeconfigapiport:26.4.2@jar",
+          "id": "generated.fabricmod:forgeconfigapiport:26.4.4@jar",
           "name": "Forge Config API Port",
           "type": "FabricMod",
           "artifact": {
-            "size": 608141,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/ForgeConfigAPIPort-v26.4.2-mc26.4.x-Fabric.jar",
-            "MD5": "f168bb9a474da0b59ff02667a3ab6acc"
+            "size": 608186,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/ForgeConfigAPIPort-v26.4.4-mc26.4.x+fabric.jar",
+            "MD5": "4b8ec523c2cea8134397af67ce520148"
           }
         },
         {
-          "id": "generated.fabricmod:iris:1.12.4+mc26.4@jar",
+          "id": "generated.fabricmod:iris:1.12.5+mc26.4.1@jar",
           "name": "Iris",
           "type": "FabricMod",
           "artifact": {
-            "size": 3346045,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/iris-fabric-1.12.4+mc26.4.jar",
-            "MD5": "958136eec337fe956e80032c3eb0ef5a"
+            "size": 3358877,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/iris-fabric-1.12.5+mc26.4.1.jar",
+            "MD5": "93ea1137526f295f152d0447a4eb9dde"
           }
         },
         {
-          "id": "generated.fabricmod:journeymap:26.4-6.0.12@jar",
+          "id": "generated.fabricmod:journeymap:26.4.1-6.0.12+fabric@jar",
           "name": "Journeymap",
           "type": "FabricMod",
           "artifact": {
-            "size": 4423498,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/journeymap-fabric-26.4-6.0.12.jar",
-            "MD5": "ba19b277f12cba748c8268e5073cdcca"
+            "size": 4424177,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/journeymap-fabric-26.4.1-6.0.12.jar",
+            "MD5": "c3937fa5c643914e322431ae908286c1"
           }
         },
         {
@@ -256,13 +256,13 @@
           }
         },
         {
-          "id": "generated.fabricmod:commandkeys:3.105.0-beta.3+26.4@jar",
+          "id": "generated.fabricmod:commandkeys:3.106.0+26.4.1@jar",
           "name": "Command Keys",
           "type": "FabricMod",
           "artifact": {
-            "size": 269159,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/commandkeys-fabric-3.105.0-beta.3+26.4.jar",
-            "MD5": "96d3d65e35f5eb5ab7031ebcfb554a5d"
+            "size": 269152,
+            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/commandkeys-fabric-3.106.0+26.4.1.jar",
+            "MD5": "151ce6176794afe253686f03f5a14375"
           }
         },
         {

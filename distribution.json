@@ -38,7 +38,7 @@
               "name": "Fabric (version.json)",
               "type": "VersionManifest",
               "artifact": {
-                "size": 2838,
+                "size": 2842,
                 "url": "https://32m1nd0t.github.io/mc-distro/repo/versions/26.4.1-fabric-0.20.1/26.4.1-fabric-0.20.1.json",
                 "MD5": "91cae9d67b68cd8d7cfbc01b3d31a7bb"
               }

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.99",
+  "version": "1.0.100",
   "rss": "<LINK TO RSS FEED>",
   "discord": {
     "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
@@ -111,7 +111,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 1846734,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/fabric-api-0.170.1+26.4.1.jar",
+            "url": "https://raw.githubusercontent.com/32m1nd0t/mc-distro/main/servers/wlsserver-26.4/fabricmods/required/fabric-api-0.170.1+26.4.1.jar",
             "MD5": "723a9f032f46f7e9d1e059334633a9a7"
           }
         },
@@ -141,7 +141,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 608186,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/ForgeConfigAPIPort-v26.4.4-mc26.4.x+fabric.jar",
+            "url": "https://raw.githubusercontent.com/32m1nd0t/mc-distro/main/servers/wlsserver-26.4/fabricmods/required/ForgeConfigAPIPort-v26.4.4-mc26.4.x+fabric.jar",
             "MD5": "4b8ec523c2cea8134397af67ce520148"
           }
         },
@@ -151,7 +151,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 3358877,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/iris-fabric-1.12.5+mc26.4.1.jar",
+            "url": "https://raw.githubusercontent.com/32m1nd0t/mc-distro/main/servers/wlsserver-26.4/fabricmods/required/iris-fabric-1.12.5+mc26.4.1.jar",
             "MD5": "93ea1137526f295f152d0447a4eb9dde"
           }
         },
@@ -161,7 +161,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 4424177,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/journeymap-fabric-26.4.1-6.0.12.jar",
+            "url": "https://raw.githubusercontent.com/32m1nd0t/mc-distro/main/servers/wlsserver-26.4/fabricmods/required/journeymap-fabric-26.4.1-6.0.12.jar",
             "MD5": "c3937fa5c643914e322431ae908286c1"
           }
         },
@@ -261,7 +261,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 269152,
-            "url": "https://32m1nd0t.github.io/mc-distro/servers/wlsserver-26.4/fabricmods/required/commandkeys-fabric-3.106.0+26.4.1.jar",
+            "url": "https://raw.githubusercontent.com/32m1nd0t/mc-distro/main/servers/wlsserver-26.4/fabricmods/required/commandkeys-fabric-3.106.0+26.4.1.jar",
             "MD5": "151ce6176794afe253686f03f5a14375"
           }
         },
